@@ -12,3 +12,5 @@ mostly afkmaxing
 w2i
 i advise blocking me if ur uncomfy with the fact i'm profic. use it as a coping method
 i just ignore harassment btw so don't bother. 
+<hr>
+<img width="362" height="74" alt="animals-dogs" src="https://github.com/user-attachments/assets/cec7d106-3f26-468d-b01a-185beca03ea6" />
